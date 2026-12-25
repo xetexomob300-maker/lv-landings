@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.png">
 <title>Par mums</title>
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
@@ -12,12 +13,16 @@
   h2 { font-size:18px; margin:18px 0 8px; }
   p { margin-bottom:10px; color:#3a4149; }
   a.back { display:inline-block; margin-top:24px; color:#1a7f4e; }
+  .wrap{overflow-wrap:anywhere}
+  a:focus-visible{outline:3px solid #185ecd;outline-offset:3px}
+  .card,.grid>*{min-width:0}
+  @media(max-width:480px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card{padding:10px}.wrap{padding:18px 12px}.btn{line-height:1.35}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <h1>Par mums</h1>
-  <p>Mēs esam ražotāja veikals: oriģinālos produktus pārdodam tieši, bez starpniekiem un viltojumiem.</p><p>Katrs pasūtījums tiek apstiprināts pa tālruni, un jāmaksā tikai saņemot — bez priekšapmaksas.</p><p>Ja jums ir jautājumi par produktu, piegādi vai pasūtījumu, rakstiet mums: atbildam vienas darba dienas laikā.</p>
+  <p>Pieteikumu nododam partneriem, lai viņi jums piezvanītu par pasūtījumu.</p><p>Sarunas laikā precizējiet daudzumu, kopējo cenu un maksāšanas veidu.</p><p>Pirms pasūtījuma apstiprināšanas pārbaudiet piegādes maksu un termiņu.</p><p><a href="/kontakt.html">Kontakti</a></p>
   <a class="back" href="/">← Atpakaļ uz sākumlapu</a>
 </div>
 </body>
